@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Опис аномалій Зони та список спорядження сталкера">
+  <title>Аномалії – Довідник сталкера</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти до вмісту</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="40" height="40">
+        <span>Довідник сталкера</span>
+      </a>
+      <button id="menu-btn" class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Меню</button>
+      <nav aria-label="Головне меню">
+        <ul id="menu" class="menu">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="locations.html">Локації</a></li>
+          <li><a href="anomalies.html" aria-current="page">Аномалії</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="wrap">
+    <h1>Аномалії та спорядження</h1>
+    <p>Аномалія – ділянка, де не діють звичайні закони фізики. Натисніть на назву, щоб прочитати опис.</p>
+
+    <details>
+      <summary>Трамплін</summary>
+      <p>Гравітаційна аномалія. Відкидає все, що в неї потрапило. Її видно за легким тремтінням повітря та листям навколо.</p>
+    </details>
+    <details>
+      <summary>Карусель</summary>
+      <p>Гравітаційна аномалія. Піднімає жертву в повітря, розкручує та розриває.</p>
+    </details>
+    <details>
+      <summary>Воронка</summary>
+      <p>Гравітаційна аномалія. Затягує предмети до центру, після чого відбувається викид енергії.</p>
+    </details>
+    <details>
+      <summary>Електра</summary>
+      <p>Електрична аномалія. Має вигляд блакитних розрядів біля землі, розряджається при наближенні.</p>
+    </details>
+    <details>
+      <summary>Жарка</summary>
+      <p>Термічна аномалія. У спокійному стані майже непомітна, при активації випускає стовп полум'я.</p>
+    </details>
+    <details>
+      <summary>Холодець</summary>
+      <p>Хімічна аномалія. Світиться зеленим, часто трапляється в підвалах і підземеллях.</p>
+    </details>
+
+    <h2>Список спорядження</h2>
+    <p>Позначте, що вже зібрано. Список збережеться у браузері.</p>
+    <ul id="gear" class="gear">
+      <li><label><input type="checkbox" data-item="1"> Болти для перевірки дороги</label></li>
+      <li><label><input type="checkbox" data-item="2"> Детектор аномалій</label></li>
+      <li><label><input type="checkbox" data-item="3"> Аптечки та бинти</label></li>
+      <li><label><input type="checkbox" data-item="4"> Антирад</label></li>
+      <li><label><input type="checkbox" data-item="5"> Їжа та вода</label></li>
+      <li><label><input type="checkbox" data-item="6"> Ліхтарик</label></li>
+      <li><label><input type="checkbox" data-item="7"> Запас набоїв</label></li>
+    </ul>
+    <p id="progress" role="status"></p>
+    <p><button id="reset" class="button" type="button">Очистити список</button></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Якименко Даніл, група КІУКІу-25-1</p>
+      <p>Неофіційний навчальний сайт. S.T.A.L.K.E.R. належить GSC Game World. Зображення створено для цього сайту.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+  <script src="gear.js"></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Локації гри S.T.A.L.K.E.R.: Тінь Чорнобиля з пошуком і фільтром">
+  <title>Локації – Довідник сталкера</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти до вмісту</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="40" height="40">
+        <span>Довідник сталкера</span>
+      </a>
+      <button id="menu-btn" class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Меню</button>
+      <nav aria-label="Головне меню">
+        <ul id="menu" class="menu">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="locations.html" aria-current="page">Локації</a></li>
+          <li><a href="anomalies.html">Аномалії</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="wrap">
+    <h1>Локації «Тіні Чорнобиля»</h1>
+    <p>Основні місця першої гри. Скористайтеся пошуком за словом або виберіть етап проходження.</p>
+
+    <form class="filter" id="filter">
+      <p>
+        <label for="search">Пошук</label>
+        <input type="search" id="search" placeholder="Наприклад, лабораторія">
+      </p>
+      <p>
+        <label for="stage">Етап гри</label>
+        <select id="stage">
+          <option value="all">усі</option>
+          <option value="start">початок</option>
+          <option value="middle">середина</option>
+          <option value="end">фінал</option>
+        </select>
+      </p>
+    </form>
+    <p id="count" role="status"></p>
+
+    <div class="cards">
+      <article class="card" data-stage="start">
+        <h2>Кордон</h2>
+        <p class="tag">Початок гри</p>
+        <p>Перша локація гри. Тут розташоване селище новачків, а торговець Сидорович видає перші завдання.</p>
+      </article>
+      <article class="card" data-stage="start">
+        <h2>Звалище</h2>
+        <p class="tag">Початок гри</p>
+        <p>Пагорби забрудненої техніки та будівельного сміття. Через Звалище проходять дороги до кількох сусідніх локацій.</p>
+      </article>
+      <article class="card" data-stage="start">
+        <h2>НДІ «Агропром»</h2>
+        <p class="tag">Початок гри</p>
+        <p>Комплекс науково-дослідного інституту. Під будівлями є підземелля, де знаходиться схованка Стрільця.</p>
+      </article>
+      <article class="card" data-stage="middle">
+        <h2>Темна долина</h2>
+        <p class="tag">Середина гри</p>
+        <p>Велика територія з покинутими будівлями та базою бандитів. Звідси можна потрапити в лабораторію X-18.</p>
+      </article>
+      <article class="card" data-stage="middle">
+        <h2>Бар</h2>
+        <p class="tag">Середина гри</p>
+        <p>Територія угруповання «Обов'язок». У барі «100 рентген» працює Бармен, який купує речі та дає завдання.</p>
+      </article>
+      <article class="card" data-stage="middle">
+        <h2>Янтар</h2>
+        <p class="tag">Середина гри</p>
+        <p>Місцевість біля висохлого озера з мобільним табором учених. Поруч розташована лабораторія X-16.</p>
+      </article>
+      <article class="card" data-stage="middle">
+        <h2>Армійські склади</h2>
+        <p class="tag">Середина гри</p>
+        <p>Колишня військова база, яку займає угруповання «Свобода».</p>
+      </article>
+      <article class="card" data-stage="end">
+        <h2>Рудий ліс</h2>
+        <p class="tag">Фінал гри</p>
+        <p>Ліс із високим рівнем радіації на шляху до Радара. Тут багато аномалій.</p>
+      </article>
+      <article class="card" data-stage="end">
+        <h2>Прип'ять</h2>
+        <p class="tag">Фінал гри</p>
+        <p>Покинуте місто, у якому відбуваються бої з угрупованням «Моноліт».</p>
+      </article>
+      <article class="card" data-stage="end">
+        <h2>ЧАЕС</h2>
+        <p class="tag">Фінал гри</p>
+        <p>Чорнобильська атомна електростанція в центрі Зони та фінальна частина сюжету.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Якименко Даніл, група КІУКІу-25-1</p>
+      <p>Неофіційний навчальний сайт. S.T.A.L.K.E.R. належить GSC Game World. Зображення створено для цього сайту.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+  <script src="locations.js"></script>
+</body>
+</html>
